@@ -17,5 +17,3 @@ The game assets used can be found for free at:
 - [SciFi Enemies and Vehicles](https://assetstore.unity.com/packages/3d/characters/robots/scifi-enemies-and-vehicles-15159)
 - [Mirror](https://assetstore.unity.com/packages/tools/network/mirror-129321)
 - [Noble Connect Free](https://assetstore.unity.com/packages/tools/network/noble-connect-free-141599)
-
-Created, designed, and developed by [Lucas Coutinho](https://lucascoutinho.dev). Open sourced under the [MIT](LICENSE) license ❤️.
